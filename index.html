@@ -969,6 +969,77 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+    "2026-12-01": {
+      intro: "Tuesday's three: a leading AI company chooses to slow down and prove safety isn't optional, Google builds identity checks for AI agents before they reach your inbox, and AI-first customer service reveals what human expertise is actually worth.",
+      trends: [
+        {
+          title: "Anthropic paused its next model — and that's what mature AI adoption looks like",
+          source_url: "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/",
+          body: "Anthropic, the company behind Claude, announced a <em>six-week delay to its next frontier model's training</em> and a 14-day waiting period before using new models for internal research. CEO Dario Amodei called it precautionary, not reactive — and the company's shares rose on the news. The lesson for every organization adopting AI: building in deliberate pause points before scaling something new isn't hesitation. It's readiness.",
+          slants: {
+            strategy:   "Build review gates into your AI rollout plan — the organizations that pause to validate before scaling will compound faster than those that sprint and backtrack.",
+            leaders:    "When you model deliberate pacing — testing before expanding, reviewing before committing — your teams learn that thoughtful adoption is the standard, not the obstacle.",
+            operations: "Every new AI tool or workflow deserves a trial period with clear success criteria before it touches production processes.",
+            pm:         "Add a validation checkpoint to your AI project timelines — it's easier to build in a pause now than to retrofit one after something goes sideways.",
+            admin:      "You already know the value of double-checking before hitting send — that instinct is exactly what organizations need as they roll out AI tools."
+          },
+          challenge: {
+            steps: [
+              "Think of one AI tool or feature your team is currently using or planning to adopt.",
+              "Open your company-approved AI tool and try this prompt: <em>\"I'm evaluating whether to expand our use of [describe the tool or feature]. What are five questions I should answer before scaling it to more people or processes? Focus on risk, readiness, and rollback.\"</em>",
+              "Review the five questions and honestly score how well your team could answer each one today.",
+              "Share your biggest gap in the group — the question you couldn't confidently answer."
+            ]
+          }
+        },
+        {
+          title: "Google is requiring AI agents to show ID before they touch your email",
+          source_url: "https://www.forbes.com/sites/janakirammsv/2026/11/30/google-forces-ai-agents-onto-mcp-to-reach-gmail-and-drive-data/",
+          body: "Starting February 2027, Google will require AI agents to connect to Gmail, Drive, and Calendar through <em>managed gateways with dedicated identity credentials</em> — not raw API access. Admins will be able to approve, block, and audit every agent that touches the workspace. It's the same pattern that played out with third-party apps a decade ago: first the tools arrive, then the guardrails catch up.",
+          slants: {
+            strategy:   "Agent governance is following the same trajectory as cloud governance and app governance before it — get your policies in shape now, while the platform controls are still rolling out.",
+            leaders:    "Ask your IT team one question this week: do we know which AI agents have access to our workspace tools? If the answer is not yet, that's the project to greenlight.",
+            operations: "New approval workflows for AI agent access mean you'll want to inventory which automations and integrations currently connect to your team's tools — before the February deadline surfaces them for you.",
+            pm:         "If your project uses any third-party AI integrations with Google Workspace, add a line item to your Q1 plan for the access migration — February will arrive fast.",
+            admin:      "You'll likely be one of the first people managing agent access approvals — start learning where the new admin controls live so you're ready when the switch flips."
+          },
+          challenge: {
+            steps: [
+              "Open a note or document and list every AI tool or integration that connects to your team's email, calendar, or file storage — include anything that reads, sends, or organizes on your behalf.",
+              "For each one, write down: <em>\"Who approved this? Who has access? What data can it see?\"</em>",
+              "If you can't answer for any of them, flag it as a gap worth raising with your IT team.",
+              "Share your count in the group — how many AI-connected tools did you find? Most people are surprised by the number."
+            ]
+          }
+        },
+        {
+          title: "AI-first customer service is showing what human expertise is actually worth",
+          source_url: "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/",
+          body: "Zendesk's CEO says AI now resolves <em>between 80 and 90% of customer support interactions</em> at its most advanced customers — and the company is shifting its pricing from per-seat to per-resolution. That pricing change signals something bigger: when AI handles the volume, the humans still in the loop handle the highest-stakes, most complex interactions. The value of the remaining work goes up, not down.",
+          slants: {
+            strategy:   "When a major platform shifts from per-seat to per-outcome pricing, it's a signal to rethink how you measure team value — volume handled matters less than outcomes delivered.",
+            leaders:    "As routine work gets absorbed by AI, the people handling complex cases need deeper training and broader authority — invest in developing their judgment, not just their throughput.",
+            operations: "Start identifying which of your team's recurring tasks are high-volume but low-complexity — those are the first candidates for AI assistance, freeing your team for work that requires real expertise.",
+            pm:         "If your project involves any customer-facing or internal support workflow, model what happens when most routine requests are handled by AI — the resource plan changes significantly.",
+            admin:      "The tasks that require reading the room, knowing the history, and making a judgment call are becoming the most valued part of support work — and those are skills you already use every day."
+          },
+          challenge: {
+            steps: [
+              "Pick one process your team handles that involves responding to recurring requests — support tickets, internal questions, approval workflows, anything repetitive.",
+              "Open your company-approved AI tool and try this prompt: <em>\"Here's a type of request my team handles regularly: [describe it briefly, without sharing confidential details]. Estimate what percentage could be resolved by a well-trained AI with access to standard documentation, and what percentage genuinely requires human judgment. Explain your reasoning.\"</em>",
+              "Compare the AI's estimate to your own instinct — where do you agree, and where do you disagree?",
+              "Share both estimates in the group — the gap between the AI's split and yours is where the most interesting conversation starts."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "Big purchase on your mind? Let AI help you decide like a strategist tonight.",
+        body: "December is full of buying decisions — gifts, tech, appliances, maybe something you've been putting off. Pick one thing you're genuinely deciding between two options on, and try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"I'm deciding between [option A] and [option B]. Before you compare them, ask me five questions about how I'll actually use it, what matters most to me, and what I've already tried. Then give me a comparison table weighted by my priorities.\"<br><br>That technique — <em>asking AI to interview you before it advises you</em> — turns generic product comparisons into recommendations that actually fit your life."
+      }
+    },
+
     "2026-11-30": {
       intro: "Monday's three: AWS just made AI agents a built-in feature of everyday work tools, re:Invent's exhibitor floor reveals an industry that cares more about trust than new tricks, and Gallup finds that managers — not software — determine whether AI adoption actually sticks. Tonight's homework: the year is almost over, so let AI help you take a clear-eyed look at your finances before January hits.",
       trends: [
