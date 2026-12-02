@@ -4,7 +4,7 @@
     "trends": [
       {
         "title": "AI is quietly becoming a voice in the room when pay gets decided",
-        "body": "<cite index=\"24-1\">More than half of US companies are exploring AI for compensation planning, according to a Marsh survey of 450 firms.</cite> At TD Synnex, the comp team is going further: <cite index=\"20-6\">TD Synnex's HR team plans to start using Syndio's new salary-suggesting artificial intelligence tool</cite> to help flag pay gaps before they become expensive problems (Bloomberg, December 2026).",
+        "body": "<em>More than half of US companies are exploring AI for compensation planning</em>, according to a Marsh survey of 450 firms. At TD Synnex, the comp team is going further: their HR team plans to start using Syndio's new salary-suggesting AI tool to help flag pay gaps before they become expensive problems.",
         "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/ai-tools-are-being-used-to-set-employee-salaries-and-pay-raises",
         "slants": {
           "strategy": "This is your opening to build the business case for AI-assisted pay benchmarking as part of next year's workforce planning, before a patchwork of vendor tools gets adopted ad hoc.",
@@ -25,7 +25,7 @@
       },
       {
         "title": "New data says AI is adding work, not clearing it — and that's useful information",
-        "body": "<cite index=\"32-1\">Since adopting AI into their workflows, time spent across every job responsibility shot up anywhere from 27% to 346%, according to a 2026 ActivTrak report that analyzed 10,584 users 180 days before and after their AI adoption.</cite> <cite index=\"32-4\">There wasn't a single activity category in which using AI actually saved users time</cite>, which is a signal to redesign workflows rather than just add AI on top of them.",
+        "body": "A 2026 ActivTrak report analyzing 10,584 users found that since adopting AI, <em>time spent across every job responsibility shot up anywhere from 27% to 346%</em>. There wasn't a single activity category in which AI actually saved users time — which is a signal to redesign workflows rather than just add AI on top of them.",
         "source_url": "https://fortune.com/2026/12/01/billionaire-mark-cuban-warns-workers-push-back-on-ai-stuck-at-the-office-tech-savvy-peers-more-work-life-balance/",
         "slants": {
           "strategy": "Use this data point to make the case that 2027's AI roadmap needs process redesign built in, not just more tool licenses.",
@@ -46,7 +46,7 @@
       },
       {
         "title": "Your next performance review might grade how well you prompt",
-        "body": "A new global survey of business leaders finds <cite index=\"65-3\">an additional 87% of UK respondents report that effective AI prompting has become a key part of the appraisal process</cite>, while <cite index=\"57-2\">nearly half (43%) of British business leaders are engaged in the 'nine-to-offline' workday, compared with 40% in the US and 29% in France</cite> (TechRadar, December 2026). Prompting is quickly becoming a named, visible skill — not just a background habit.",
+        "body": "A new global survey of business leaders finds <em>87% of UK respondents say effective AI prompting has become a key part of the appraisal process</em>, while nearly half (43%) of British business leaders report a shorter 'nine-to-offline' workday (TechRadar, December 2026). Prompting is quickly becoming a named, visible skill — not just a background habit.",
         "source_url": "https://www.techradar.com/pro/bosses-say-using-ai-has-shrunk-their-working-day-but-most-normal-workers-dont-agree-in-the-nine-to-offline-idea",
         "slants": {
           "strategy": "Build AI fluency into your next workforce planning cycle as an explicit, nameable skill rather than an assumed one.",
