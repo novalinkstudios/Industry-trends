@@ -27,11 +27,11 @@
         "source_url": "https://casrai.org/news/lumina-gallup-survey-employers-human-skills-over-ai-tools-2026",
         "body": "A Lumina Foundation–Gallup survey of U.S. employers hiring entry-level workers found that <em>communication — not AI proficiency — is still the most valued skill</em>. Only 30% of employers rated AI tool skills as \"very important.\" And 34% said AI had actually increased entry-level hiring at their organization, compared to just 23% who said it decreased.",
         "slants": {
-          "strategy": "AI fluency matters, but the bridge skill — framing problems, evaluating outputs, communicating decisions — is the durable advantage.",
+          "strategy": "When building your team's capability roadmap, weight communication and critical thinking above AI tool proficiency — the tools change fast, but judgment compounds.",
           "leaders": "When you're hiring, look for people who ask sharp questions and think critically. AI tools can be learned in weeks; judgment takes years to build.",
-          "operations": "The best ops people won't be prompt engineers — they'll be the ones who know which questions to ask and when to trust the answer.",
-          "pm": "Your value as a PM doesn't come from mastering a tool — it comes from knowing what success looks like and holding the team to it.",
-          "admin": "Your communication instincts, context awareness, and people skills are exactly what AI can't replicate. That's not changing."
+          "operations": "Build your ops bench around people who know which questions to ask — you can teach anyone a tool, but you can't shortcut the instinct for what matters.",
+          "pm": "When you're staffing a project, the people who define success clearly and hold the team to it will outperform the ones who just know the tools.",
+          "admin": "The people on your team with the strongest communication instincts and context awareness are the ones to develop and retain — AI can't replicate what they do."
         },
         "challenge": {
           "steps": [
@@ -48,11 +48,11 @@
         "source_url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
         "body": "The OECD's 2026 AI survey of over 8,000 employers across 13 countries found something the fear-driven headlines missed: <em>among AI-adopting companies, 39% grew their workforce while only 11% reduced it</em>. AI adopters were no more likely to cut jobs than non-adopters. The shift is in what the work looks like — not whether it exists.",
         "slants": {
-          "strategy": "The real question isn't \"Will AI eliminate roles?\" — it's \"How fast can we redesign roles to capture the value AI unlocks?\"",
-          "leaders": "Use this data in your next team conversation about AI. Fear-based narratives slow adoption; evidence-based ones accelerate it.",
-          "operations": "AI is adding capacity to teams, not subtracting people. That's the case for learning how to direct it well.",
-          "pm": "Project staffing models are changing shape, but the OECD data says they're growing, not shrinking. Plan accordingly.",
-          "admin": "If AI anxiety has been in the background for you, here's the data point to hold onto: adopters are hiring more, not less."
+          "strategy": "Use this data to reframe your workforce planning: the question isn't where to cut headcount — it's where to redesign roles so your teams capture more value.",
+          "leaders": "Share this data with your teams. When people stop fearing replacement, they start experimenting — and that's where the real productivity gains come from.",
+          "operations": "AI is adding capacity to teams, not subtracting people. Build your hiring plans around directing AI well, not replacing the people who do.",
+          "pm": "Staffing models are changing shape, but the OECD data says they're growing. When you plan next quarter's headcount, factor in AI as an amplifier, not a substitute.",
+          "admin": "When you're building or developing your team, lean into this: the organizations adopting AI fastest are the ones hiring more people, not fewer."
         },
         "challenge": {
           "steps": [
@@ -65,7 +65,7 @@
       }
     ],
     "homework": {
-      "title": "Holiday shopping season is here. Tonight, let AI help you lock down your digital life before the new year.",
+      "title": "Tonight, let AI help you lock down your digital life before the new year.",
       "body": "December is peak season for phishing and account breaches. Use your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) to run a quick personal security checkup:",
       "prompt": "\"I want to improve my personal digital security but I don't know where to start. Walk me through it step by step — do one thing at a time, explain why it matters, and check in with me before moving to the next step. Start with whatever will make the biggest difference.\"<br><br>That pattern — <em>one step at a time, check in before moving on</em> — keeps AI from overwhelming you with a wall of information. It works anytime a topic feels big and you want to learn as you go."
     }
