@@ -1,6 +1,6 @@
 {
   "2026-12-04": {
-    "intro": "Friday's three: AWS shipped a way to prove — with math, not just testing — that AI agents won't break your rules. A bipartisan task force finds that nearly half of U.S. workers use AI but it barely touches 6% of actual work hours — the gap between experimentation and integration is where strategy lives. And Forrester predicts that for every AI agent your organization officially deploys, employees will quietly build ten more on their own. Tonight's homework: holiday cards are waiting, so let AI help you write one that actually sounds like you.",
+    "intro": "Friday's three: AWS shipped a way to prove — with math, not just testing — that AI agents won't break your rules. A bipartisan task force finds that nearly half of U.S. workers use AI but it barely touches 6% of actual work hours — the gap between experimentation and integration is where strategy lives. And Forrester predicts that for every AI agent your organization officially deploys, employees will quietly build ten more on their own. Tonight's homework: there's someone you've been meaning to write to — let AI help you draft a message that actually sounds like you.",
     "trends": [
       {
         "title": "AWS Greenlight makes AI agent trust provable, not just promised",
@@ -64,9 +64,9 @@
       }
     ],
     "homework": {
-      "title": "Holiday cards are calling. Tonight, let AI help you write one that actually sounds like you.",
-      "body": "The hardest part of a holiday card or year-end letter isn't what to say — it's making it sound like you, not a robot. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I need to write a holiday message to [describe who — family, friends, colleagues, your team]. Here's a sample of how I actually write — this is a real message I sent recently: [paste a casual text, email, or note you wrote to someone you're comfortable with]. Using my voice and style — not yours — help me draft a short, warm holiday message. Match my tone, my sentence length, and the way I naturally express things. If you're unsure about something, ask me first.\"<br><br>That technique — <em>giving AI a sample of your real writing so it matches your voice</em> — is called style extraction. It's one of the most useful prompting skills you can learn. It works for any writing task: cover letters, thank-you notes, LinkedIn posts, even difficult emails. The more samples you provide, the more the result sounds like you — not like AI."
+      "title": "There's someone you've been meaning to write to. Tonight, let AI help you say it in your own voice.",
+      "body": "The hardest part of writing to someone you care about isn't what to say — it's making it sound like you, not a robot. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I need to write a personal message to [describe who — a friend you haven't talked to in a while, a family member, a mentor, a former colleague]. Here's a sample of how I actually write — this is a real message I sent recently: [paste a casual text, email, or note you wrote to someone you're comfortable with]. Using my voice and style — not yours — help me draft a short, warm message. Match my tone, my sentence length, and the way I naturally express things. If you're unsure about something, ask me first.\"<br><br>That technique — <em>giving AI a sample of your real writing so it matches your voice</em> — is called style extraction. It's one of the most useful prompting skills you can learn. It works for any writing task: cover letters, thank-you notes, LinkedIn posts, even difficult emails. The more samples you provide, the more the result sounds like you — not like AI."
     }
   },
   "2026-12-03": {
