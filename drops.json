@@ -1,6 +1,6 @@
 {
   "2026-12-05": {
-    "intro": "Saturday's three: eight of the world's biggest tech companies just issued a rare joint statement — and it reveals how AI is compressing the timeline on decisions organizations have been putting off. Google Meet now turns your meetings into short AI video recaps, another sign that AI is becoming a feature built into tools you already use. And a cloud price war is heating up, which means the real barrier to AI value is shifting from budget to skill. Tonight's homework: it's the weekend and people are gathering — let AI help you build a custom trivia game that's actually fun.",
+    "intro": "Saturday's three: eight of the world's biggest tech companies just issued a rare joint statement — and it reveals how AI is compressing the timeline on decisions organizations have been putting off. Google Meet now turns your meetings into short AI video recaps, another sign that AI is becoming a feature built into tools you already use. And a cloud price war is heating up, which means the real barrier to AI value is shifting from budget to skill. Tonight's homework: it's December and your kitchen is calling — let AI walk you through baking something new this weekend.",
     "trends": [
       {
         "title": "Eight tech giants agree on something — and it's worth paying attention to",
@@ -65,9 +65,9 @@
       }
     ],
     "homework": {
-      "title": "It's Saturday and people are gathering. Let AI help you build a trivia game that's actually fun.",
-      "body": "Generic trivia is fine. Custom trivia — built around the people in the room — is a whole different level. Whether it's tonight's dinner, a holiday party, or a lazy weekend hangout, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I want to create a custom trivia game for [number] people. The group includes [describe ages, relationships, interests — e.g., 'my parents who love classic rock, my teenage nephew who's obsessed with basketball, and my partner who watches too many true crime documentaries']. Build me 4 rounds of 5 questions each: Round 1 should be easy and fun to warm everyone up, Round 2 should mix the group's interests so everyone gets a moment, Round 3 should be harder, and Round 4 should be a lightning round with quick-fire answers. Include the answers at the end, and add one bonus question that only someone in THIS specific group would get.\"<br><br>That technique — <em>stacking multiple constraints in a single prompt</em> — is called constraint stacking. Instead of asking for 'trivia questions,' you told AI the group size, the audience's interests, the difficulty curve, and the format all at once. The more specific your constraints, the more tailored the output. Use it anytime you want something custom: a workout plan, a meal plan, an itinerary, a playlist — give AI all your parameters up front and let it solve for the intersection."
+      "title": "It's December and your kitchen is calling. Let AI walk you through baking something new this weekend.",
+      "body": "You don't need to be a baker — you just need a free AI tool (ChatGPT, Claude, Gemini, or Perplexity) and a willingness to get flour on your hands. Try this:",
+      "prompt": "\"I want to bake something this weekend but I'm a [beginner/intermediate/experienced] baker. I have about [time] and a standard home kitchen. Ask me what ingredients I already have, what flavors I like, and whether I'm baking for myself or sharing with others — then suggest three options ranked from easiest to most impressive. For whichever I pick, walk me through it one step at a time and check in before moving to the next step.\"<br><br>That technique — <em>telling AI your skill level and asking it to calibrate</em> — is adaptive difficulty. Instead of getting a recipe that assumes too much or too little, you let AI meet you where you are. It works for any skill-based task: learning guitar, starting a workout routine, picking up a new language. State your level honestly, and AI adjusts the complexity so you're challenged but not lost."
     }
   },
   "2026-12-04": {
