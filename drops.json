@@ -1,6 +1,6 @@
 {
   "2026-12-06": {
-    "intro": "Sunday's three: Microsoft just made Copilot available without a Microsoft 365 subscription — a signal that AI tools are becoming standalone essentials, not add-ons to existing software. 3M is giving 30,000 employees an AI workplace assistant, showing what the shift from pilot to company-wide rollout looks like. And Salesforce is giving AI agents their own login credentials, which means your team's access map is about to include non-human workers. Tonight's homework: the holidays are almost here — let AI help you build a custom trivia game for your next gathering.",
+    "intro": "Sunday's three: Microsoft just made Copilot available without a Microsoft 365 subscription — a signal that AI tools are becoming standalone essentials, not add-ons to existing software. 3M is giving 30,000 employees an AI workplace assistant, showing what the shift from pilot to company-wide rollout looks like. And Salesforce is giving AI agents their own login credentials, which means your team's access map is about to include non-human workers. Tonight's homework: there's something you've always wanted to understand better — tonight, let AI be your personal tutor.",
     "trends": [
       {
         "title": "Microsoft just made AI tools available without a full software subscription",
@@ -66,9 +66,9 @@
       }
     ],
     "homework": {
-      "title": "The holidays are close. Tonight, let AI help you create a custom trivia game for your next gathering.",
-      "body": "Whether it's a family dinner, a holiday party, or a casual get-together, a personalized trivia game takes five minutes to make and gets everyone laughing. The key technique tonight: give the AI specific details about your audience so it can customize the output. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I'm planning a trivia game for [number] people. The group includes [brief description — ages, interests, inside jokes, shared experiences]. Build me 4 rounds of 5 questions each. Make one round about our shared interests, one general knowledge, one pop culture from [decade], and one wildcard round that will make us laugh. Include answers on a separate page.\"<br><br>The more specific you are about your group, the better AI gets at personalizing. That's true for trivia — and for every other prompt you'll ever write."
+      "title": "There's something you've always wanted to understand better. Tonight, let AI walk you through it — at your pace.",
+      "body": "Economics, how the electrical grid works, why some investments compound, how courts actually decide cases — pick any topic you've been curious about but never had time to properly learn. The technique tonight: ask AI to teach you in stages and check your understanding before moving on. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I want to understand [topic] but I'm starting from scratch. Teach me in 3 short stages — beginner, intermediate, and 'now I get it.' After each stage, ask me one question to check whether I understood before moving on. Keep it conversational, no jargon.\"<br><br>That pattern — <em>teach me in stages, check my understanding first</em> — works for anything from AI itself to tax law to music theory. It turns AI from a search engine into a patient tutor."
     }
   },
   "2026-12-05": {
