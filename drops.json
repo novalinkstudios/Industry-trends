@@ -1,4 +1,76 @@
 {
+  "2026-12-06": {
+    "intro": "Sunday's three: Microsoft just made Copilot available without a Microsoft 365 subscription — a signal that AI tools are becoming standalone essentials, not add-ons to existing software. 3M is giving 30,000 employees an AI workplace assistant, showing what the shift from pilot to company-wide rollout looks like. And Salesforce is giving AI agents their own login credentials, which means your team's access map is about to include non-human workers. Tonight's homework: the holidays are almost here — let AI help you build a custom trivia game for your next gathering.",
+    "trends": [
+      {
+        "title": "Microsoft just made AI tools available without a full software subscription",
+        "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+        "body": "Starting December 1, businesses can buy Microsoft Copilot without first holding a Microsoft 365 subscription. That's a meaningful shift. <em>For three years, enterprise AI tools lived inside existing software bundles</em> — you couldn't get Copilot without committing to the full productivity suite first. Now AI access stands on its own, priced from $18 per user per month. The procurement question is no longer \"can we afford the bundle\" — it's \"which teams get access first.\"",
+        "slants": {
+          "strategy": "Build your AI access plan around roles and use cases, not around which teams already have the right software license.",
+          "leaders": "This removes one of the most common procurement blockers your team leads have been citing — now the question is readiness, not licensing.",
+          "operations": "Standalone pricing means you can run a focused AI rollout for ops teams without touching everyone else's software stack.",
+          "pm": "If your project plans assumed AI tools were tied to a larger platform migration, revisit those timelines — the dependency just disappeared.",
+          "admin": "Watch for new license types in your admin console — standalone Copilot seats will need their own onboarding and permission workflows."
+        },
+        "challenge": {
+          "steps": [
+            "Think about one recurring task you do weekly that involves summarizing, drafting, or organizing information.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I need to [describe your task]. Walk me through the most efficient way to do this, step by step, assuming I have 15 minutes.\"</em>",
+            "Compare the AI's approach to how you currently do it. Note one step you could skip or shorten.",
+            "Share your finding in the group: what's the one step you'd change?"
+          ]
+        }
+      },
+      {
+        "title": "3M is giving half its workforce an AI assistant — here's what that signals",
+        "source_url": "https://press.aboutamazon.com/aws/2026/12/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai",
+        "body": "3M announced this week that it's rolling out AWS Quick — an AI-powered workplace assistant — to <em>30,000 employees</em>, roughly half its global workforce. This isn't a small pilot or an innovation team experiment. It started with sales reps building custom workflows, proved the value, and now it's going company-wide. The pattern matters more than the specific tool: pilot, prove, then give everyone access.",
+        "slants": {
+          "strategy": "If your organization is still in the pilot phase, start building the case for the rollout stage — 3M's move shows what comes next.",
+          "leaders": "Company-wide AI access only works when managers invest in onboarding and coaching. The technology decision is the easy part.",
+          "operations": "The real work in a 30,000-person rollout isn't installation — it's workflow integration, data quality, and change management.",
+          "pm": "Track how 3M phases this. A rollout to half the workforce is a multi-quarter program, not a launch day.",
+          "admin": "Mass AI tool rollouts mean new support requests, permission issues, and training gaps — start planning for that volume now."
+        },
+        "challenge": {
+          "steps": [
+            "Make a list of three teams in your organization that would benefit most from an AI assistant for their daily work.",
+            "For each team, write one sentence describing the specific task AI could help with most.",
+            "Open your company-approved AI tool and ask: <em>\"I want to pitch an AI pilot for a team that spends most of its time on [describe the task]. What three questions should I answer before proposing this?\"</em>",
+            "Pick the strongest question and draft a one-sentence answer.",
+            "Share your team pick and your best question-and-answer in the group."
+          ]
+        }
+      },
+      {
+        "title": "AI agents are getting their own login credentials — and your org chart is evolving",
+        "source_url": "https://cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+        "body": "Salesforce launched Agent Identity this week, giving AI agents <em>their own credentials and scoped permissions</em> instead of piggybacking on employee logins. Over 100 companies are already using it. The shift is structural: when an agent has its own access profile, it shows up in your audit trail as a distinct actor. Your team's access maps, compliance reviews, and workflow documentation are about to include non-human workers alongside human ones.",
+        "slants": {
+          "strategy": "Start thinking about AI agents as entries in your organizational access model — with defined roles, permissions, and accountability lines.",
+          "leaders": "Ask your IT and security teams: how are we tracking what AI agents can access today? If the answer is \"through employee logins,\" that's a gap worth closing.",
+          "operations": "Agent-specific credentials mean you can audit what an AI did separately from what a human did — that's a compliance improvement worth pushing for.",
+          "pm": "If AI agents are part of your project workflows, they need to be in your RACI charts. Document what the agent does and who's accountable for its output.",
+          "admin": "New agent accounts mean new entries in your identity management system — treat them like onboarding a new team member with specific access rights."
+        },
+        "challenge": {
+          "steps": [
+            "List two or three tools or systems your team uses daily that require a login.",
+            "For each one, ask yourself: could an AI agent usefully do part of the work inside this tool?",
+            "Open your company-approved AI tool and try: <em>\"If an AI agent had its own login to [name the tool], what three tasks could it handle on its own, and what would still need a human to approve?\"</em>",
+            "Look at the split between agent tasks and human tasks. Does it match your instinct, or did it surprise you?",
+            "Share your most surprising agent-vs-human split in the group."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "The holidays are close. Tonight, let AI help you create a custom trivia game for your next gathering.",
+      "body": "Whether it's a family dinner, a holiday party, or a casual get-together, a personalized trivia game takes five minutes to make and gets everyone laughing. The key technique tonight: give the AI specific details about your audience so it can customize the output. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I'm planning a trivia game for [number] people. The group includes [brief description — ages, interests, inside jokes, shared experiences]. Build me 4 rounds of 5 questions each. Make one round about our shared interests, one general knowledge, one pop culture from [decade], and one wildcard round that will make us laugh. Include answers on a separate page.\"<br><br>The more specific you are about your group, the better AI gets at personalizing. That's true for trivia — and for every other prompt you'll ever write."
+    }
+  },
   "2026-12-05": {
     "intro": "Saturday's three: eight of the world's biggest tech companies just issued a rare joint statement — and it reveals how AI is compressing the timeline on decisions organizations have been putting off. Google Meet now turns your meetings into short AI video recaps, another sign that AI is becoming a feature built into tools you already use. And a cloud price war is heating up, which means the real barrier to AI value is shifting from budget to skill. Tonight's homework: it's December and your kitchen is calling — let AI walk you through baking something new this weekend.",
     "trends": [
