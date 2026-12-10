@@ -64,9 +64,9 @@
       }
     ],
     "homework": {
-      "title": "Tonight, let AI build you a playlist that actually matches your mood.",
-      "body": "No algorithm knows you as well as you know yourself. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"Build me a 10-song playlist for [describe the vibe: winding down after a long day, energizing a morning run, background for cooking dinner, focus for deep work]. Include a mix of well-known tracks and ones I probably haven't heard. After your first list, I'll tell you which ones hit and which missed, and you'll revise.\"<br><br>That technique, <em>giving AI feedback and asking it to revise</em>, is called iterative refinement. The first answer is just the starting point. The magic happens when you say \"yes to these, no to those, here's why.\" Each round gets sharper. Use it anywhere: draft an email, get it partway there, then tell AI what to fix. Two rounds beats one draft every time."
+      "title": "Tonight, let AI coach you through taking a better photo with whatever camera you already have.",
+      "body": "Your phone camera is more capable than you think. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I want to take a great photo of [describe your subject: my dog on the couch, the view from my window, my dinner plate, a friend's portrait]. I'm using [your phone model or camera]. The lighting is [describe it: dim living room, golden hour, overhead fluorescent, cloudy afternoon]. I have no photography training. Give me exactly three specific adjustments I can make right now to get a noticeably better shot, and explain each one in plain language.\"<br><br>That technique, <em>stacking multiple constraints in a single prompt</em> (the subject, the tool, the lighting, your skill level, the output format), is called constraint stacking. The more specific boundaries you give AI, the more targeted and useful the answer becomes. Vague questions get vague answers. Try it anywhere: instead of \"help me write an email,\" say \"help me write a two-paragraph email to my manager about pushing a deadline, in a tone that's direct but not defensive.\" Constraints are instructions."
     }
   },
   "2026-12-09": {
