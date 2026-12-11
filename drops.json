@@ -67,9 +67,9 @@
       }
     ],
     "homework": {
-      "title": "Let AI plan something just for you this week",
-      "body": "Pick something personal you've been putting off — planning a weekend trip, decoding a confusing bill, or writing a tricky text to a friend — and try it with ChatGPT, Claude, Gemini, or Perplexity (all free).",
-      "prompt": "Try this: <em>\"I need help with [your task]. Before you give me any suggestions, ask me 3 questions to understand what I actually want.\"</em> Answer its questions honestly, then see how much better the result is compared to just asking it to do the task cold — that's the power of letting AI ask before it answers."
+      "title": "Friday night project. Let AI build a crossword puzzle about your actual year.",
+      "body": "Holiday gathering coming up? Inside jokes with friends? A year's worth of family moments worth remembering? Tonight, turn them into something playable. Open ChatGPT, Claude, Gemini, or Perplexity (all free).",
+      "prompt": "Try this: <em>\"Create a crossword puzzle with 10–12 clues based on my year. Here are some highlights to work with: [share 5–6 memorable moments, inside jokes, milestones, or running gags from your year]. Make the clues fun and specific — the kind only people who know me would get.\"</em><br><br>Notice how feeding AI your raw, unpolished details — not a tidy request — produces something only you could have made. Use this technique whenever you want AI to create something personal: give it the messy specifics and let it find the shape."
     }
   },
   "2026-12-10": {
