@@ -67,9 +67,9 @@
       }
     ],
     "homework": {
-      "title": "Friday night project. Let AI build a crossword puzzle about your actual year.",
-      "body": "Holiday gathering coming up? Inside jokes with friends? A year's worth of family moments worth remembering? Tonight, turn them into something playable. Open ChatGPT, Claude, Gemini, or Perplexity (all free).",
-      "prompt": "Try this: <em>\"Create a crossword puzzle with 10–12 clues based on my year. Here are some highlights to work with: [share 5–6 memorable moments, inside jokes, milestones, or running gags from your year]. Make the clues fun and specific — the kind only people who know me would get.\"</em><br><br>Notice how feeding AI your raw, unpolished details — not a tidy request — produces something only you could have made. Use this technique whenever you want AI to create something personal: give it the messy specifics and let it find the shape."
+      "title": "Friday night philosophy. Pick a small moral dilemma and let AI argue it three ways.",
+      "body": "Tipping on a terrible meal. Telling a friend their idea won't work. Keeping the extra change. We all face tiny ethical puzzles — tonight, pick one and see how different thinkers would handle it. Open ChatGPT, Claude, Gemini, or Perplexity (all free).",
+      "prompt": "Try this: <em>\"Here's a situation I faced recently: [describe it]. Show me how a Stoic, a utilitarian, and a care ethicist would each advise me — in plain language, not jargon. Then tell me which perspective I seem to already be leaning toward, based on how I described the situation.\"</em><br><br>That last line — asking AI to reflect your own framing back to you — is a technique that reveals your assumptions. Try it whenever you want to understand not just what to do, but why you already lean the way you do."
     }
   },
   "2026-12-10": {
