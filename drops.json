@@ -67,9 +67,9 @@
       }
     ],
     "homework": {
-      "title": "Let AI plan something just for you this week",
-      "body": "Pick something personal you've been putting off — planning a weekend trip, decoding a confusing bill, or writing a tricky text to a friend — and try it with ChatGPT, Claude, Gemini, or Perplexity (all free).",
-      "prompt": "Try this: <em>\"I need help with [your task]. Before you give me any suggestions, ask me 3 questions to understand what I actually want.\"</em> Answer its questions honestly, then see how much better the result is compared to just asking it to do the task cold — that's the power of letting AI ask before it answers."
+      "title": "Friday night philosophy. Pick a small moral dilemma and let AI argue it three ways.",
+      "body": "Tipping on a terrible meal. Telling a friend their idea won't work. Keeping the extra change. We all face tiny ethical puzzles — tonight, pick one and see how different thinkers would handle it. Open ChatGPT, Claude, Gemini, or Perplexity (all free).",
+      "prompt": "Try this: <em>\"Here's a situation I faced recently: [describe it]. Show me how a Stoic, a utilitarian, and a care ethicist would each advise me — in plain language, not jargon. Then tell me which perspective I seem to already be leaning toward, based on how I described the situation.\"</em><br><br>That last line — asking AI to reflect your own framing back to you — is a technique that reveals your assumptions. Try it whenever you want to understand not just what to do, but why you already lean the way you do."
     }
   },
   "2026-12-10": {
