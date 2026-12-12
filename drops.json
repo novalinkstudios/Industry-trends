@@ -1,6 +1,6 @@
 {
   "2026-12-12": {
-    "intro": "Saturday's three: Time's Person of the Year runs an AI safety company, and that says something about where real value is heading. The OECD finds three-quarters of adults have tried AI but only 6% use it daily at work, revealing the biggest integration gap in modern business. And Microsoft's president calls for AI guardrails, signaling that governance just became a leadership-level priority. Tonight's homework: it's the weekend, so let AI design a themed dinner you can actually pull off.",
+    "intro": "Saturday's three: Time's Person of the Year runs an AI safety company, and that says something about where real value is heading. The OECD finds three-quarters of adults have tried AI but only 6% use it daily at work, revealing the biggest integration gap in modern business. And Microsoft's president calls for AI guardrails, signaling that governance just became a leadership-level priority. Tonight's homework: it's the weekend, so let AI build you a playlist that actually fits your life right now.",
     "trends": [
       {
         "title": "The person who defined 2026 runs an AI safety company",
@@ -64,9 +64,9 @@
       }
     ],
     "homework": {
-      "title": "It's the weekend. Let AI design a themed dinner you can actually pull off.",
-      "body": "You don't need a culinary degree or a Pinterest board. Just pick a theme, tell AI who's coming, and let it build the whole evening. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I want to host a themed dinner [this weekend / next week]. The theme is [pick one: a country's cuisine you've never cooked, a decade like '1970s dinner party,' a color like 'everything golden,' a movie or show you love, or something playful like 'breakfast for dinner']. I'm cooking for [number] people, my skill level is [beginner / intermediate / confident], and my budget is about [amount]. Design the full experience: a 3-course menu I can realistically make, a playlist or background vibe suggestion, and one small detail for the table that ties the theme together. For each dish, give me a difficulty rating and a time estimate so I can plan my afternoon.\"<br><br>That technique, <em>starting with a theme and asking AI to build a complete experience around it</em>, is concept-first design. Instead of planning food, music, and atmosphere separately, you give AI one unifying idea and let it make everything cohere. Try it for any experience: a date night, a kids' birthday party, a weekend outing. Name the concept first, and the details fall into place."
+      "title": "It's the weekend. Let AI build you a playlist that actually fits your life right now.",
+      "body": "Everyone has a playlist they haven't updated in two years. This weekend, hand AI the vibe and let it surprise you. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Build me a playlist for [pick one: a long drive, a Saturday morning cleaning session, a winding-down evening, a focused work block, a backyard hangout, or something specific to your week]. I like [name 2-3 artists or genres you've been into lately], but I want to discover new stuff too. Mix in at least 5 artists I've probably never heard of. Make it about 90 minutes. For each song, add one line about why it fits the vibe.\"<br><br>Then refine it: <em>\"That's close, but tracks 4 and 7 don't fit. Replace them with something that matches the energy of track 3.\"</em><br><br>That technique is <em>progressive refinement</em>. Instead of trying to describe exactly what you want upfront, you start broad and let AI give you a first pass, then steer it by pointing to what's already working. It's faster than over-specifying, and you end up with something you wouldn't have thought to ask for. Try it whenever you're building something based on taste: a reading list, a weekend itinerary, a gift list."
     }
   },
   "2026-12-11": {
