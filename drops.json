@@ -1,6 +1,6 @@
 {
   "2026-12-13": {
-    "intro": "Sunday's three: McKinsey says most of AI's economic value comes from reinvention, not cost-cutting — and most organizations are looking in the wrong place. Nvidia researchers find that AI output can pass every test and still carry hidden flaws nobody checks for. And former AI safety researchers are leaving the labs to push for binding rules, signaling that voluntary governance alone won't cut it. Tonight: build a custom trivia game for your next get-together and learn the single most useful prompting habit there is.",
+    "intro": "Sunday's three: McKinsey says most of AI's economic value comes from reinvention, not cost-cutting — and most organizations are looking in the wrong place. Nvidia researchers find that AI output can pass every test and still carry hidden flaws nobody checks for. And former AI safety researchers are leaving the labs to push for binding rules, signaling that voluntary governance alone won't cut it. Tonight: build a bucket list that's actually actionable and learn the prompting habit that makes everything AI gives you better.",
     "trends": [
       {
         "title": "AI's biggest payoff isn't efficiency — it's reinvention",
@@ -65,9 +65,9 @@
       }
     ],
     "homework": {
-      "title": "It's Sunday. Build a custom trivia game for your next get-together — and learn the prompting habit that makes everything better.",
-      "body": "AI is surprisingly good at trivia — but it's even better when you give it a first draft and then refine. This technique, building in rounds, works for everything from trip planning to meal prep. Try it tonight in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"Create a trivia game for [number] people. Make it [casual / competitive / family-friendly]. Include 20 questions across four categories: [pick four — e.g., movies, science, food, local history]. Mix easy, medium, and hard questions.\"<br><br>Now here's the key: <em>don't stop at the first answer</em>. Send a follow-up prompt: \"Good start. Now make three changes: replace the three easiest questions with harder ones, add a tiebreaker round, and make the [your favorite category] questions specifically about [your city, your decade, your niche interest].\" That second prompt — the one that refines the first output — is where the real quality happens. AI's first draft is a starting point, not a final product. Train yourself to always send at least one follow-up, and everything AI gives you gets noticeably better."
+      "title": "The year is winding down. Tonight, let AI help you build a bucket list that's actually actionable.",
+      "body": "Most bucket lists are just wish lists that sit in a note forever. The difference is structure — and AI is great at adding it. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Help me build a bucket list for the next three years. I want ideas across five areas: travel, learning, relationships, creativity, and health. Give me four ideas per area — mix ambitious and achievable.\"<br><br>Now here's the key: <em>don't stop at the first answer</em>. Send a follow-up: \"Good list. Now pick the five most realistic ones I could start in the next 90 days. For each, give me the single smallest first step I could take this week.\" That second prompt — the one that refines and focuses the first output — is called <em>building in rounds</em>. AI's first draft is a brainstorm; your follow-up turns it into a plan. Train yourself to always send at least one refinement prompt, and everything AI gives you gets noticeably more useful."
     }
   },
   "2026-12-12": {
