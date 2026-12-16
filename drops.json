@@ -1,6 +1,6 @@
 {
   "2026-12-16": {
-    "intro": "Three things worth thinking about today: G20 leaders find early consensus on AI guardrails, bringing clarity that helps every planning team. AWS gives AI agents their own identity, removing a key compliance barrier to enterprise deployment. And new research finds 59% of enterprises have deployed AI, but only 25% have actually transformed how they work.",
+    "intro": "Three things worth thinking about today: G20 leaders find early consensus on AI guardrails, bringing clarity that helps every planning team. AWS gives AI agents their own identity, removing a key compliance barrier to enterprise deployment. And new research finds 59% of enterprises have deployed AI, but only 25% have actually transformed how they work. Tonight's homework: let AI build you a stress-management toolkit that fits your actual day.",
     "trends": [
       {
         "title": "Global AI rules are taking shape, and that's good news for planners",
@@ -62,7 +62,12 @@
           ]
         }
       }
-    ]
+    ],
+    "homework": {
+      "title": "Feeling the midweek weight? Let AI help you build a stress-management toolkit that actually fits your life.",
+      "body": "Generic advice like 'take a deep breath' rarely sticks because it ignores context. AI is better when you give it yours. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Here's what my typical workday looks like: [describe your schedule briefly]. The moments I feel the most stressed are usually [describe 2-3 triggers, like back-to-back meetings, unclear priorities, or end-of-day inbox overflow]. I have about [X] minutes of flexibility during the day. Build me a personalized stress-management toolkit with three techniques: one I can do in under 2 minutes between meetings, one for a 10-minute midday reset, and one for winding down after work. For each, explain why it works and how to make it a habit.\"<br><br>That technique, <em>giving AI your real constraints and triggers before asking for solutions</em>, is what turns generic wellness advice into something you'll actually use. It works for any self-improvement goal: fitness, focus, sleep. Start with what your day really looks like, and the recommendations get practical."
+    }
   },
   "2026-12-15": {
     "intro": "Tuesday's three: South Korea launches free AI assistants for every citizen today, a signal that governments are treating AI access as infrastructure. Valoir finds that 9% of organizations have built the foundation to develop AI skills at scale, and they're pulling ahead. And the AI vendor market is maturing fast, giving enterprise buyers more leverage than ever. Tonight's homework: let AI help you redesign your morning routine from scratch.",
