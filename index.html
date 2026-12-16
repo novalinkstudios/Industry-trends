@@ -14603,7 +14603,7 @@
         <p class="intro">${drop.intro}</p>
       </div>
       ${drop.trends.map(renderTrend).join('')}
-      <details class="homework">
+      ${drop.homework ? `<details class="homework">
         <summary class="homework-summary">
           <div class="homework-summary-text">
             <span class="homework-eyebrow">Homework</span>
@@ -14615,7 +14615,7 @@
           <p class="homework-body">${drop.homework.body}</p>
           <div class="homework-prompt">${drop.homework.prompt}</div>
         </div>
-      </details>
+      </details>` : ''}
       ${renderDropNav(key)}
     `;
 
