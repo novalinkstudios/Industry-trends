@@ -1,6 +1,6 @@
 {
   "2026-12-17": {
-    "intro": "Three things worth your attention today: PwC finds 82% of executives say AI adoption is outpacing their governance, and 71% are rethinking investments because of it. The Qlik AI Council argues that in 2027, enterprise AI will be measured by the decisions it improves. And new research finds 42% of workers still haven't received organized AI training, widening the gap between who's ready and who's not. Tonight's homework: let AI bring structure to your holiday gift list.",
+    "intro": "Three things worth your attention today: PwC finds 82% of executives say AI adoption is outpacing their governance, and 71% are rethinking investments because of it. The Qlik AI Council argues that in 2027, enterprise AI will be measured by the decisions it improves. And new research finds 42% of workers still haven't received organized AI training, widening the gap between who's ready and who's not. Tonight's homework: let AI design you the perfect movie marathon.",
     "trends": [
       {
         "title": "Executives are recalibrating AI investments — and that's a sign of maturity",
@@ -64,9 +64,9 @@
       }
     ],
     "homework": {
-      "title": "The holidays are here. Tonight, let AI bring strategy to your gift list.",
-      "body": "Gift-giving stress usually comes from two things: not knowing what to get, and not knowing what to spend. AI handles both when you give it real constraints. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"Here's my gift list: [list 3–5 people with one line about each — their interests, your relationship, what you gave them last year if you remember]. My total budget is [amount]. For each person, give me three gift ideas ranked by thoughtfulness-to-cost ratio, with a price estimate for each. Flag any that I could make, combine, or experience together instead of buying. At the end, show me a budget breakdown so I stay on track.\"<br><br>That technique — <em>asking AI to rank options by a specific criterion</em> — works for any comparison: 'rank by impact,' 'rank by feasibility,' 'rank by urgency.' It forces the AI to evaluate, not just list."
+      "title": "Thursday night sorted. Let AI design you the perfect movie marathon.",
+      "body": "Whether it's a solo evening or a group night, a good marathon isn't random — it's curated. AI is surprisingly good at this when you tell it what you're actually in the mood for. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I'm in the mood for [genre, era, or vibe — e.g., 'smart thrillers from the last decade,' '90s comfort movies,' 'documentaries that change how you see the world']. I have about [X] hours tonight. Build me a marathon of 3–4 films in the right viewing order, with a one-sentence case for each pick and a one-line transition that connects them thematically. No spoilers. Bonus: suggest one wildcard pick I'd never find on my own.\"<br><br>That technique — <em>setting specific constraints before asking for recommendations</em> — keeps AI from defaulting to the obvious top-10 list. It works for books, restaurants, playlists, and anything else where 'good' depends on what you're actually looking for."
     }
   },
   "2026-12-16": {
