@@ -1,6 +1,6 @@
 {
   "2026-12-17": {
-    "intro": "Three things worth your attention today: PwC finds 82% of executives say AI adoption is outpacing their governance, and 71% are rethinking investments because of it. The Qlik AI Council argues that in 2027, enterprise AI will be measured by the decisions it improves. And new research finds 42% of workers still haven't received organized AI training, widening the gap between who's ready and who's not. Tonight's homework: let AI help you recreate that restaurant dish you can't stop thinking about.",
+    "intro": "Three things worth your attention today: PwC finds 82% of executives say AI adoption is outpacing their governance, and 71% are rethinking investments because of it. The Qlik AI Council argues that in 2027, enterprise AI will be measured by the decisions it improves. And new research finds 42% of workers still haven't received organized AI training, widening the gap between who's ready and who's not. Tonight's homework: let AI build you a custom crossword puzzle about something you actually care about.",
     "trends": [
       {
         "title": "Executives are recalibrating AI investments — and that's a sign of maturity",
@@ -64,9 +64,9 @@
       }
     ],
     "homework": {
-      "title": "Tonight, let AI help you recreate that restaurant dish you can't stop thinking about.",
-      "body": "Everyone has one — the dish from a restaurant that you wish you could have again right now. AI is surprisingly good at reverse-engineering recipes when you describe what you remember. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"There's a dish I had at [restaurant name or type, e.g., 'a Thai place downtown' or 'my grandmother's kitchen']. Here's what I remember about it: [describe the flavors, textures, key ingredients you noticed, what made it special]. I'm a [beginner/intermediate/confident] home cook with a [basic/well-stocked] kitchen. Reverse-engineer this dish for me: give me a recipe that gets as close as possible, flag any tricky techniques with a simpler alternative, and tell me which single ingredient will make the biggest difference in getting it right.\"<br><br>That technique — <em>describing an outcome and asking AI to work backward</em> — is useful far beyond cooking. It works for replicating a presentation style you admired, a process that worked well, or any result you want to reproduce without the original instructions."
+      "title": "Tonight, let AI build you a custom crossword puzzle about something you actually care about.",
+      "body": "Crossword puzzles are more fun when the clues are personal. AI can generate a themed puzzle in seconds — about your industry, your favorite show, your hobby, or anything else you'd actually enjoy solving. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Build me a crossword puzzle with 10–15 clues themed around [your topic — e.g., 'project management,' 'the Marvel Cinematic Universe,' '90s hip-hop,' 'coffee brewing methods']. Make the clues clever but fair — no obscure trivia, just satisfying 'aha' moments. Include a mix of easy and medium-difficulty clues. Present it as a numbered grid I can solve on paper or screen, with the clue list below it. Put the answer key at the very end, clearly separated.\"<br><br>That technique — <em>giving AI a creative format and a personal topic</em> — is useful beyond puzzles. It works for generating custom quizzes for your team, themed icebreakers for meetings, or study guides that actually hold your attention."
     }
   },
   "2026-12-16": {
