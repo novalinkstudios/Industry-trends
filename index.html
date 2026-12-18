@@ -969,6 +969,77 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+    "2026-12-18": {
+      intro: "Friday's three: OpenAI's latest data shows the gap between AI-leading and typical organizations doubled in six months. Google just made AI agents free for everyone, raising the floor on what people expect from their tools. And AI agents are now delivering enterprise software, compressing implementation timelines from months to weeks. Tonight's homework: let AI help you finish your holiday gift list with one week to go.",
+      trends: [
+        {
+          title: "The AI adoption gap doubled in six months — and it's a planning signal",
+          source_url: "https://openai.com/index/enterprise-ai-in-2027/",
+          body: "OpenAI's December Enterprise Signals report shows the gap between its top-performing enterprises and typical ones <em>widened from 4.9\u00d7 to 8.1\u00d7 in just six months</em>. The top firms aren't just using AI more — they've shifted to agentic products for 76% of their output, up from 38% in May. Typical firms are growing too, but the leading organizations are pulling away faster than the middle can close the gap.",
+          slants: {
+            strategy:   "If your team is still in exploratory mode, the leading organizations aren't waiting. Map where you are on the adoption curve and pick one workflow to move from pilot to production this quarter.",
+            leaders:    "The gap isn't about budget — it's about how deeply AI is embedded in daily work. Ask your team: are we using AI to explore, or to operate?",
+            operations: "Agentic workflows are where the acceleration is happening. Identify one repetitive operational process that could run as an AI agent workflow, not just an AI-assisted one.",
+            pm:         "Project plans that treat AI as an add-on tool will fall further behind plans that build AI into the workflow from the start. Revisit your 2027 project templates.",
+            admin:      "You don't need to be at a frontier firm to start building the habits that define one. Pick one daily task and try running it through AI every day this week."
+          },
+          challenge: {
+            steps: [
+              "Think about how your team uses AI today: is it occasional (search, drafting) or embedded in a daily workflow?",
+              "Open your company-approved AI tool and paste this prompt: <em>\"My team currently uses AI for [list your uses]. Based on what leading organizations are doing, what's the next level of AI integration we should aim for? Give me three specific steps to get there, ranked by impact.\"</em>",
+              "Pick the highest-impact step and write down what you'd need to try it next week.",
+              "Share your current AI usage level and your chosen next step in the group."
+            ]
+          }
+        },
+        {
+          title: "Free AI agents for everyone changes what employees expect at work",
+          source_url: "https://www.techrepublic.com/article/news-google-gemini-agent-rollout/",
+          body: "Google began rolling out its Gemini agent at no cost this week in the US, Canada, Australia, and South Korea. It's not a chatbot — it's <em>a proactive agent that works across Gmail, Calendar, Drive, and the web in one continuous conversation</em>, handling tasks like scheduling, research, and email management. When a tool like this is free for personal use, it sets a new baseline: employees who use it at home will wonder why work tools are still harder to use.",
+          slants: {
+            strategy:   "Free consumer AI agents accelerate public AI fluency. Your planning assumptions about stakeholder and customer AI literacy need updating.",
+            leaders:    "Your team members are about to get more AI-capable on their own time. Channel that energy by giving them structured ways to bring those skills to work.",
+            operations: "When personal AI agents handle scheduling and email triage for free, the operational workflows that still require manual coordination start to look outdated.",
+            pm:         "Stakeholder expectations for AI-assisted project management are about to rise. Get ahead by piloting one AI-driven workflow in your next project cycle.",
+            admin:      "A free AI agent that manages your personal calendar and email is worth trying this weekend. The skills transfer directly to work, and you'll be ahead of the curve."
+          },
+          challenge: {
+            steps: [
+              "If you haven't tried a free AI agent yet, open Google's Gemini (gemini.google.com), ChatGPT, or Claude in your browser.",
+              "Try this prompt: <em>\"Here are three things on my plate this week at work: [list them, keeping details non-confidential]. Help me prioritize them by impact and urgency, then suggest one task you could help me draft or research right now.\"</em>",
+              "Follow through on the AI's suggestion for one task. Notice how it feels to delegate the first draft.",
+              "Share in the group: what did you delegate, and was the result usable or did it need significant editing?"
+            ]
+          }
+        },
+        {
+          title: "AI agents are now delivering enterprise software — and that reshapes project timelines",
+          source_url: "https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/",
+          body: "Creatio launched an AI-powered delivery system this week that uses <em>agents with built-in platform knowledge to design, build, test, and deliver enterprise solutions</em>. The specific vendor matters less than the signal: AI agents aren't just tools inside software anymore — they're doing the work of deploying and configuring the software itself. Implementation timelines that once ran months are starting to compress to weeks.",
+          slants: {
+            strategy:   "If AI can compress a six-month implementation into weeks, your enterprise technology roadmap timelines need revisiting. Factor AI-assisted deployment into your next planning cycle.",
+            leaders:    "Faster implementations mean faster time-to-value — but also faster time-to-mistakes if governance isn't built in. Pair speed with clear checkpoints.",
+            operations: "When AI agents handle the technical build, your team's value shifts to defining requirements clearly and testing outcomes rigorously. Both are operational strengths.",
+            pm:         "Project estimates based on traditional implementation timelines may be outdated by next quarter. Start asking vendors what AI-assisted delivery looks like for your next rollout.",
+            admin:      "Faster software deployments mean the supporting work — documentation, training, change communication — needs to keep pace. Position yourself as the person who ensures nothing gets skipped."
+          },
+          challenge: {
+            steps: [
+              "Think about the last enterprise software rollout your team was involved in. How long did it take from decision to go-live?",
+              "Open your company-approved AI tool and paste this prompt: <em>\"My team recently implemented [software or system name]. The process took [timeline]. Walk me through which parts of that implementation could be accelerated with AI-assisted delivery, and which parts still need human judgment. Be specific.\"</em>",
+              "Review the breakdown. Identify the one phase where AI acceleration would have the biggest impact.",
+              "Share your implementation timeline and the phase you'd accelerate first in the group."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "One week to go. Tonight, let AI help you finish your holiday gift list without the panic.",
+        body: "Gift-giving is stressful when you're guessing. AI gets sharper when you tell it what to rule out. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"I need a gift for [person — e.g., my sister, my manager, my 14-year-old nephew]. Here's what I know about them: [2–3 things they like or care about]. Here's what to rule out: [things they already have, things they don't like, or a budget cap]. Give me five ideas ranked by how likely they are to actually be appreciated — not generic, not gimmicky. For the top pick, tell me exactly where to get it.\"<br><br>That technique — <em>telling AI what to eliminate before it suggests</em> — is called setting exclusion criteria. It works for any recommendation task: vendor selection, restaurant picks, vacation planning, even hiring decisions. The more you tell AI what's off the table, the sharper the remaining options get."
+      }
+    },
+
     "2026-12-17": {
       intro: "Three things worth your attention today: PwC finds 82% of executives say AI adoption is outpacing their governance, and 71% are rethinking investments because of it. The Qlik AI Council argues that in 2027, enterprise AI will be measured by the decisions it improves. And new research finds 42% of workers still haven't received organized AI training, widening the gap between who's ready and who's not. Tonight's homework: let AI build you a custom crossword puzzle about something you actually care about.",
       trends: [
