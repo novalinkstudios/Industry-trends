@@ -1,6 +1,6 @@
 {
   "2026-12-18": {
-    "intro": "Friday's three: OpenAI's latest data shows the gap between AI-leading and typical organizations doubled in six months. Google just made AI agents free for everyone, raising the floor on what people expect from their tools. And AI agents are now delivering enterprise software, compressing implementation timelines from months to weeks. Tonight's homework: let AI help you finish your holiday gift list with one week to go.",
+    "intro": "Friday's three: OpenAI's latest data shows the gap between AI-leading and typical organizations doubled in six months. Google just made AI agents free for everyone, raising the floor on what people expect from their tools. And Cisco just committed $9 million to an agentic AI research consortium led by a Turing Award winner — a signal that the networking giant is building the science underneath the agent hype. Tonight's homework: let AI help you prepare to negotiate a bill you've been overpaying.",
     "trends": [
       {
         "title": "The AI adoption gap doubled in six months — and it's a planning signal",
@@ -43,30 +43,30 @@
         }
       },
       {
-        "title": "AI agents are now delivering enterprise software — and that reshapes project timelines",
-        "source_url": "https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/",
-        "body": "Creatio launched an AI-powered delivery system this week that uses <em>agents with built-in platform knowledge to design, build, test, and deliver enterprise solutions</em>. The specific vendor matters less than the signal: AI agents aren't just tools inside software anymore — they're doing the work of deploying and configuring the software itself. Implementation timelines that once ran months are starting to compress to weeks.",
+        "title": "Cisco commits $9 million to agentic AI research — and bets on reinforcement learning's next chapter",
+        "source_url": "https://www.ualberta.ca/en/news/news-releases-and-statements/announcements/2026/12-dec/cisco-taps-turing-award-winner-to-lead-new-9m-agentic-ai-research-consortium.html",
+        "body": "Cisco committed CAD $9 million this week to launch an agentic AI research consortium with the University of Alberta, <em>naming Turing Award winner Richard Sutton as its inaugural director</em>. The Cisco-University of Alberta Consortium for Agentic Research will fund roughly 16 projects in its first year — spanning safe agent behavior, real-time network management via AI, and continual learning systems. The signal for practitioners: Cisco is investing in the science underneath the agent tools everyone is racing to deploy.",
         "slants": {
-          "strategy": "If AI can compress a six-month implementation into weeks, your enterprise technology roadmap timelines need revisiting. Factor AI-assisted deployment into your next planning cycle.",
-          "leaders": "Faster implementations mean faster time-to-value — but also faster time-to-mistakes if governance isn't built in. Pair speed with clear checkpoints.",
-          "operations": "When AI agents handle the technical build, your team's value shifts to defining requirements clearly and testing outcomes rigorously. Both are operational strengths.",
-          "pm": "Project estimates based on traditional implementation timelines may be outdated by next quarter. Start asking vendors what AI-assisted delivery looks like for your next rollout.",
-          "admin": "Faster software deployments mean the supporting work — documentation, training, change communication — needs to keep pace. Position yourself as the person who ensures nothing gets skipped."
+          "strategy": "Cisco is betting that the next wave of enterprise AI depends on agents that learn continuously — not just on larger language models. Factor agentic research maturity into your AI vendor evaluation criteria.",
+          "leaders": "When a company names a Turing Award winner to direct AI research, it signals a long-term strategic commitment. Watch which vendors invest in foundational research versus feature marketing.",
+          "operations": "Agentic AI that manages networks in real time is coming. Start documenting the operational decisions your team makes manually today — those are the first candidates for agent automation tomorrow.",
+          "pm": "Real-time AI network management and safe agent behavior are research priorities, not production features yet. Keep timelines realistic, but start building requirements now for when these capabilities arrive.",
+          "admin": "Cisco's investment in safe agent behavior matters for support teams. The more AI agents enter your environment, the more critical it becomes to understand how they're governed. Ask your vendor about agent safety controls at your next renewal."
         },
         "challenge": {
           "steps": [
-            "Think about the last enterprise software rollout your team was involved in. How long did it take from decision to go-live?",
-            "Open your company-approved AI tool and paste this prompt: <em>\"My team recently implemented [software or system name]. The process took [timeline]. Walk me through which parts of that implementation could be accelerated with AI-assisted delivery, and which parts still need human judgment. Be specific.\"</em>",
-            "Review the breakdown. Identify the one phase where AI acceleration would have the biggest impact.",
-            "Share your implementation timeline and the phase you'd accelerate first in the group."
+            "Think about one operational process in your area that involves monitoring something in real time — a dashboard, a queue, an inbox.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I spend [X minutes/hours per day] monitoring [system or process]. Describe what an AI agent would need to know to handle the routine monitoring for me and only flag me when something is unusual. List the rules it would need.\"</em>",
+            "Review the rules. Notice which ones you can articulate clearly (those are automatable first) and which ones rely on gut feeling (those need human oversight longer).",
+            "Share one monitoring task you'd delegate to an agent and the first rule you'd give it in the group."
           ]
         }
       }
     ],
     "homework": {
-      "title": "One week to go. Tonight, let AI help you finish your holiday gift list without the panic.",
-      "body": "Gift-giving is stressful when you're guessing. AI gets sharper when you tell it what to rule out. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I need a gift for [person — e.g., my sister, my manager, my 14-year-old nephew]. Here's what I know about them: [2–3 things they like or care about]. Here's what to rule out: [things they already have, things they don't like, or a budget cap]. Give me five ideas ranked by how likely they are to actually be appreciated — not generic, not gimmicky. For the top pick, tell me exactly where to get it.\"<br><br>That technique — <em>telling AI what to eliminate before it suggests</em> — is called setting exclusion criteria. It works for any recommendation task: vendor selection, restaurant picks, vacation planning, even hiring decisions. The more you tell AI what's off the table, the sharper the remaining options get."
+      "title": "That subscription you keep meaning to cancel or renegotiate? Tonight, let AI help you prepare your case.",
+      "body": "Most people overpay for at least one recurring service because the negotiation feels awkward. AI is surprisingly good at preparing you for it. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I'm paying [amount] per month for [service — e.g., internet, phone plan, streaming bundle, insurance]. I've been a customer for [time]. I want to either negotiate a lower rate or find a better alternative. First, play the role of the retention specialist I'll talk to — give me the three objections they're most likely to use and a calm, specific response I can give to each one. Then tell me the two strongest leverage points I actually have as a customer.\"<br><br>That technique — <em>having AI simulate the other side of a conversation before you have it</em> — is called adversarial role-play. It works for any negotiation or difficult conversation: salary discussions, vendor contracts, even resolving a dispute with a neighbor. When you practice against realistic objections first, the real conversation feels like a rerun."
     }
   },
   "2026-12-17": {
