@@ -1,6 +1,6 @@
 {
   "2026-12-19": {
-    "intro": "Saturday's three: The U.S. government launched a national hub to track how AI is changing American jobs — and the first finding is reassuring. The AI tool market hit a consolidation milestone this week, signaling that the landscape is maturing. And four states sued major AI companies for safety accountability, raising the bar on what vendors need to prove. Tonight's homework: let AI be your movie curator for a perfect Saturday night marathon.",
+    "intro": "Saturday's three: The U.S. government launched a national hub to track how AI is changing American jobs — and the first finding is reassuring. The AI tool market hit a consolidation milestone this week, signaling that the landscape is maturing. And four states sued major AI companies for safety accountability, raising the bar on what vendors need to prove. Tonight's homework: pick a country you've never visited and let AI be your guide for the evening.",
     "trends": [
       {
         "title": "The U.S. is building data infrastructure to understand how AI changes work",
@@ -64,9 +64,9 @@
       }
     ],
     "homework": {
-      "title": "It's Saturday night. Let AI design you a movie or TV marathon you'll actually want to watch.",
-      "body": "Generic 'top 10' lists never quite land because they don't know you. AI gets better when you stack constraints — your mood, who's watching, how much time you have, and what you've already seen. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I want to plan a movie or TV marathon for tonight. Here's what I'm working with: my mood is [cozy / intense / funny / nostalgic / mind-bending]. I'm watching with [just me / my partner / friends / family with kids]. I have about [2 / 4 / 6] hours. I've already seen and loved [list 2–3 favorites in this vein]. Build me a watchlist in order, with a one-sentence case for each pick and where to stream it. If two picks are on different services, tell me which one to prioritize.\"<br><br>The technique here: <em>stacking multiple constraints in a single prompt</em> forces AI to make real trade-offs instead of giving you a generic list. It works for any recommendation task — restaurants, books, vacation destinations, even hiring criteria. The more specific your constraints, the more useful the output."
+      "title": "Saturday night, armchair travel. Pick a country you've never visited and let AI be your guide for the evening.",
+      "body": "You don't need a passport to explore. AI can walk you through a country's food, customs, music, and unwritten rules in a way that's more interesting than a travel brochure and more honest than a Wikipedia page. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I want to spend 20 minutes learning about [country]. Don't give me the tourist version. Walk me through: (1) One meal a local family would actually eat on a weeknight — with a recipe I could try. (2) Three social customs that would surprise a first-time visitor. (3) One piece of music or one artist that captures something real about the culture. (4) The single most important thing to know if I ever visit — the kind of thing a guidebook wouldn't tell me.\"<br><br>The technique here: <em>asking AI to cover a topic from multiple angles in one prompt</em> gets you a richer, more connected answer than asking four separate questions. It works for any deep-dive — researching a neighborhood before moving, understanding a new industry, or preparing for a conversation with someone whose background is different from yours."
     }
   },
   "2026-12-18": {
