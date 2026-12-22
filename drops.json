@@ -1,17 +1,17 @@
 {
   "2026-12-22": {
-    "intro": "Tuesday's three: McKinsey's latest research says trust in leadership — not training budgets — is the strongest predictor of AI readiness. Employee AI spending surged 250% this year, and procurement can't see half of it. And 2026's corporate training data shows a sharp turn toward critical thinking and AI strategy. Tonight's homework: let AI help you find the perfect last-minute holiday gift.",
+    "intro": "Tuesday's three: McKinsey's latest research says trust in leadership — not training budgets — is the strongest predictor of AI readiness. Employees are investing in AI tools at 250% the rate of last year, showing real bottom-up momentum. And 2026's corporate training data shows a sharp turn toward critical thinking and AI strategy. Tonight's homework: let AI build you the perfect playlist for your week.",
     "trends": [
       {
         "title": "Trust is the strongest predictor of AI transformation success",
         "source_url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/ai-transformations-run-on-trust",
-        "body": "McKinsey's AI readiness research puts a surprising variable at the top: <em>trust in leadership is among the strongest predictors of whether employees will adopt AI</em> — stronger than training budgets or tool access. One in five employees at every organizational level reports anxiety about AI-related changes, and those in low-trust environments are 1.5 times as likely to feel anxious as their high-trust peers. Organizations that create conditions for human-AI co-learning see 5x higher workforce engagement.",
+        "body": "McKinsey's AI readiness research puts a clear variable at the top: <em>trust in leadership is among the strongest predictors of whether employees will adopt AI</em> — stronger than training budgets or tool access. Organizations that create conditions for human-AI co-learning see 5x higher workforce engagement, 4x faster skill development, and 2x higher confidence among workers in adapting to AI. The takeaway: leaders who invest in trust are building the foundation for everything else.",
         "slants": {
           "strategy": "The organizations seeing the highest AI returns aren't the ones spending the most — they're the ones where employees trust that leadership has a plan.",
-          "leaders": "Before you roll out the next AI initiative, ask your team one question: do they trust that this change is designed to help them? Their answer predicts adoption better than any training program.",
-          "operations": "If your ops team doesn't trust that AI changes will make their work better — not just faster — adoption will stall no matter how good the tools are.",
-          "pm": "Trust issues show up as low engagement and missed milestones. If AI adoption is slower than expected, more transparency may help more than more training.",
-          "admin": "Your read on how people actually feel about changes is worth more than a survey. If the team is anxious about AI, that insight helps leadership respond before momentum stalls."
+          "leaders": "The teams moving fastest on AI have one thing in common: their people trust the reason behind the change. That trust starts with how you communicate — and it compounds.",
+          "operations": "High-trust teams adopt new tools and processes faster. Building trust into your change management approach pays off in both speed and consistency.",
+          "pm": "When teams trust the why behind a change, adoption timelines shorten. Building that transparency into your project kickoff is a force multiplier.",
+          "admin": "Your read on how people actually feel about changes is worth more than a survey. That instinct helps leadership build the trust that makes adoption stick."
         },
         "challenge": {
           "steps": [
@@ -23,15 +23,15 @@
         }
       },
       {
-        "title": "Employee AI spending surged 250% — and procurement can't see half of it",
+        "title": "Employees are investing in AI tools at record pace — a bottom-up momentum signal",
         "source_url": "https://www.emburse.com/insights/emburse-ai-index",
-        "body": "The Emburse AI Index reveals that <em>employee-expensed AI spending rose 250% year-over-year</em>, and total recorded corporate AI spending more than doubled to $159.4 million across its enterprise clients. The bigger signal: 22 of 46 AI vendors tracked were visible only in expense reports — invisible to centralized procurement. Employees are adopting AI faster than policy can keep up, and the gap between what organizations know about and what employees are actually using is widening.",
+        "body": "The Emburse AI Index reveals that <em>employee-expensed AI spending rose 250% year-over-year</em>, and total recorded corporate AI spending more than doubled to $159.4 million across its enterprise clients. Employees are leading AI adoption from the ground up: 22 of 46 AI vendors tracked first appeared in individual expense reports before showing up in procurement systems. That's real momentum — and it's coming from the people closest to the work.",
         "slants": {
-          "strategy": "Shadow AI isn't rogue behavior — it's a leading indicator. When employees spend their own expense budgets on AI tools, they're telling you what they need faster than a strategy review can.",
-          "leaders": "If your team is expensing AI tools, that's initiative, not defiance. Ask what they're using and why — those answers should inform your next budget cycle.",
-          "operations": "Your expense data is a hidden source of truth for understanding real AI adoption. Work with finance to surface which tools employees are actually buying.",
-          "pm": "Untracked tools create untracked dependencies. If your project relies on an AI tool someone is expensing personally, that's a risk worth documenting.",
-          "admin": "You often see the expense reports before anyone else does. Spotting patterns in AI tool purchases is a valuable signal you can flag for leadership."
+          "strategy": "When employees invest their own budgets in AI tools, they're showing you where the highest-value use cases are. That's free market research for your next planning cycle.",
+          "leaders": "Your team expensing AI tools is a sign of initiative worth channeling. Ask what they're using and why — those answers can shape a smarter, more responsive budget.",
+          "operations": "Expense data is an untapped signal for understanding which AI tools are delivering real value on the ground. Partner with finance to surface those patterns.",
+          "pm": "When team members find tools that help them work better, that's valuable intel. Documenting what your team is actually using builds a more accurate project toolkit.",
+          "admin": "You often see expense patterns before anyone else does. Surfacing AI tool trends is a high-value insight you can bring to leadership conversations."
         },
         "challenge": {
           "steps": [
@@ -65,9 +65,9 @@
       }
     ],
     "homework": {
-      "title": "Three days until Christmas? Let AI help you find the perfect last-minute gift.",
-      "body": "The best gifts aren't the most expensive — they're the most specific. And the secret to a great last-minute gift is telling AI exactly who you're shopping for and what your constraints are. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I need a gift for [describe the person: their age, one interest, one thing they've mentioned wanting or needing lately]. My budget is [amount]. I need it by December 25. Give me 5 ideas ranked from most personal to most practical, and for each one, tell me exactly how to get it in time — online tonight or in a store tomorrow.\"<br><br>That technique — <em>giving AI your specific constraints upfront</em> — is called constraint-based prompting. The more boundaries you set (budget, timeline, recipient details), the more useful the output gets. It works just as well at work: try it next time you need options for a vendor, a venue, or a plan."
+      "title": "Tonight, let AI build you the perfect playlist for your week.",
+      "body": "Music hits differently when it matches your mood. And AI is surprisingly good at curating a playlist when you give it enough context about what you're feeling. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I want a playlist for [describe your current mood or what you need: winding down after a long day, energizing a morning workout, focusing on deep work, cooking dinner with friends]. Give me 10 songs. For each one, tell me the artist, the song title, and one sentence about why it fits. Then suggest one wildcard pick I'd never find on my own but will love based on the vibe.\"<br><br>That last move — <em>asking AI for a wildcard pick based on your criteria</em> — is called criteria-based surprise prompting. It works because AI can search patterns across a wider range than you'd explore alone. Try it next time you need a recommendation for anything — a book, a restaurant, a weekend activity."
     }
   },
   "2026-12-21": {
