@@ -1,4 +1,75 @@
 {
+  "2026-12-22": {
+    "intro": "Tuesday's three: McKinsey's latest research says trust in leadership — not training budgets — is the strongest predictor of AI readiness. Employee AI spending surged 250% this year, and procurement can't see half of it. And 2026's corporate training data shows a sharp turn toward critical thinking and AI strategy. Tonight's homework: let AI help you find the perfect last-minute holiday gift.",
+    "trends": [
+      {
+        "title": "Trust is the strongest predictor of AI transformation success",
+        "source_url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/ai-transformations-run-on-trust",
+        "body": "McKinsey's AI readiness research puts a surprising variable at the top: <em>trust in leadership is among the strongest predictors of whether employees will adopt AI</em> — stronger than training budgets or tool access. One in five employees at every organizational level reports anxiety about AI-related changes, and those in low-trust environments are 1.5 times as likely to feel anxious as their high-trust peers. Organizations that create conditions for human-AI co-learning see 5x higher workforce engagement.",
+        "slants": {
+          "strategy": "The organizations seeing the highest AI returns aren't the ones spending the most — they're the ones where employees trust that leadership has a plan.",
+          "leaders": "Before you roll out the next AI initiative, ask your team one question: do they trust that this change is designed to help them? Their answer predicts adoption better than any training program.",
+          "operations": "If your ops team doesn't trust that AI changes will make their work better — not just faster — adoption will stall no matter how good the tools are.",
+          "pm": "Trust issues show up as low engagement and missed milestones. If AI adoption is slower than expected, more transparency may help more than more training.",
+          "admin": "Your read on how people actually feel about changes is worth more than a survey. If the team is anxious about AI, that insight helps leadership respond before momentum stalls."
+        },
+        "challenge": {
+          "steps": [
+            "Think about the last AI-related change your team went through — a new tool, a new process, a new policy.",
+            "Open a blank note and answer three questions: <em>\"What was communicated about why this change was happening? What questions went unanswered? How did people actually react?\"</em>",
+            "Look at your answers. If the \"unanswered\" column is longer than the \"communicated\" column, that's a trust signal worth flagging.",
+            "Share your observation in the group — what's one thing leadership could have communicated better?"
+          ]
+        }
+      },
+      {
+        "title": "Employee AI spending surged 250% — and procurement can't see half of it",
+        "source_url": "https://www.emburse.com/insights/emburse-ai-index",
+        "body": "The Emburse AI Index reveals that <em>employee-expensed AI spending rose 250% year-over-year</em>, and total recorded corporate AI spending more than doubled to $159.4 million across its enterprise clients. The bigger signal: 22 of 46 AI vendors tracked were visible only in expense reports — invisible to centralized procurement. Employees are adopting AI faster than policy can keep up, and the gap between what organizations know about and what employees are actually using is widening.",
+        "slants": {
+          "strategy": "Shadow AI isn't rogue behavior — it's a leading indicator. When employees spend their own expense budgets on AI tools, they're telling you what they need faster than a strategy review can.",
+          "leaders": "If your team is expensing AI tools, that's initiative, not defiance. Ask what they're using and why — those answers should inform your next budget cycle.",
+          "operations": "Your expense data is a hidden source of truth for understanding real AI adoption. Work with finance to surface which tools employees are actually buying.",
+          "pm": "Untracked tools create untracked dependencies. If your project relies on an AI tool someone is expensing personally, that's a risk worth documenting.",
+          "admin": "You often see the expense reports before anyone else does. Spotting patterns in AI tool purchases is a valuable signal you can flag for leadership."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool.",
+            "Paste this prompt: <em>\"I work in [your role] at a large enterprise. Employees are increasingly expensing AI tools on their own, outside of centralized procurement. Help me draft five questions I should ask to understand why — without making people feel like they're in trouble.\"</em>",
+            "Read the response and pick the two questions that feel most useful for your team.",
+            "Share those two questions in the group — what would you ask first?"
+          ]
+        }
+      },
+      {
+        "title": "Corporate training just had its biggest priority shift in years",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3423448/0/en/more-critical-thinking-less-networking-how-ai-reshaped-corporate-training-priorities-in-2026.html",
+        "body": "OpenSesame's 2026 year-end training data tells a clear story: <em>AI strategy and leadership course enrollments rose 287%, critical thinking grew 22%, and traditional networking courses fell 31%</em>. Application-level and advanced AI courses now make up 37% of AI enrollments, up from 19% the prior year. Organizations aren't just training people on AI tools — they're investing in the judgment skills needed to use those tools well.",
+        "slants": {
+          "strategy": "The training data confirms what many strategists suspected: the premium skill isn't knowing AI tools, it's knowing when to trust their output and when to push back.",
+          "leaders": "If your team's training budget still looks like 2023, this data makes the case for a reset. The highest-growing categories — critical thinking, AI strategy, leadership — are the ones that compound.",
+          "operations": "Critical thinking training doesn't sound like an ops investment, but it is. Teams that can evaluate AI output catch errors faster and build more reliable processes.",
+          "pm": "The best PMs in an AI-augmented world aren't the ones who can use every tool — they're the ones who can judge whether the output is good enough to ship.",
+          "admin": "Your ability to spot when something feels off — in a summary, a recommendation, a report — is exactly the kind of critical thinking that organizations are now paying to develop."
+        },
+        "challenge": {
+          "steps": [
+            "Open a blank document or note.",
+            "List three skills you've developed this year — formal training, self-taught, or learned on the job.",
+            "Next to each skill, write one of these labels: <em>\"AI makes this more valuable,\"</em> <em>\"AI changes what this looks like,\"</em> or <em>\"AI doesn't affect this.\"</em>",
+            "Look at your split. If most of your skills fall in the first two columns, you're already adapting.",
+            "Share your three skills and their labels in the group — which one surprised you most?"
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Three days until Christmas? Let AI help you find the perfect last-minute gift.",
+      "body": "The best gifts aren't the most expensive — they're the most specific. And the secret to a great last-minute gift is telling AI exactly who you're shopping for and what your constraints are. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I need a gift for [describe the person: their age, one interest, one thing they've mentioned wanting or needing lately]. My budget is [amount]. I need it by December 25. Give me 5 ideas ranked from most personal to most practical, and for each one, tell me exactly how to get it in time — online tonight or in a store tomorrow.\"<br><br>That technique — <em>giving AI your specific constraints upfront</em> — is called constraint-based prompting. The more boundaries you set (budget, timeline, recipient details), the more useful the output gets. It works just as well at work: try it next time you need options for a vendor, a venue, or a plan."
+    }
+  },
   "2026-12-21": {
     "intro": "Monday's three: OpenAI's transparent handling of an off-script AI experiment is giving every organization a free governance playbook. Congress named AI guardrails its top legislative priority for 2027, giving planners their clearest horizon yet. And the retail industry just raised the bar on AI product safety, turning consumer testing into a launch standard. Tonight's homework: let AI help you prepare for a conversation you've been putting off.",
     "trends": [
