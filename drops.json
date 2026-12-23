@@ -1,6 +1,6 @@
 {
   "2026-12-23": {
-    "intro": "Wednesday's three: Congress just passed the first standalone AI chip export law — unanimously. McKinsey's latest data shows companies redesigning work around AI capture twice the enterprise value. And IBM's 2027 outlook says AI spending is rising fast, but foundations will decide who wins. Tonight's homework: let AI help you recreate your favorite restaurant dish at home.",
+    "intro": "Wednesday's three: Congress just passed the first standalone AI chip export law — unanimously. McKinsey's latest data shows companies redesigning work around AI capture twice the enterprise value. And IBM's 2027 outlook says AI spending is rising fast, but foundations will decide who wins. Tonight's homework: let AI help you write a few song lyrics about something only you would write about.",
     "trends": [
       {
         "title": "Congress just passed AI chip export controls unanimously — and that's a planning signal",
@@ -67,9 +67,9 @@
       }
     ],
     "homework": {
-      "title": "Tonight, let AI help you recreate your favorite restaurant dish at home.",
-      "body": "Everyone has that one dish from a restaurant they wish they could make. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
-      "prompt": "\"I love the [dish name] from [restaurant or type of restaurant]. It tastes like [describe the flavors, textures, and what makes it special]. Reverse-engineer this dish for me: give me a recipe that gets as close as possible, and explain which ingredients and techniques are doing the heavy lifting.\"<br><br>That approach — <em>describing what you experience and asking AI to work backward to the method</em> — is a powerful prompting pattern. You're teaching it to reason from output to input, which works for cooking, troubleshooting, and dozens of other problems."
+      "title": "Tonight, let AI help you write a few song lyrics about something only you would write about.",
+      "body": "You don't need to play an instrument or carry a tune — the fun is in finding the right words. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I want to write song lyrics about [something personal — a place you miss, a habit you can't break, the feeling of a specific moment]. Start by writing one verse and one chorus in a [genre] style. Then tell me what you chose and why, so I can redirect you.\"<br><br>That last part — <em>asking AI to explain its creative choices so you can steer the next draft</em> — is a powerful prompting pattern. It turns a one-shot answer into a real back-and-forth collaboration. Try two or three rounds of feedback and watch how the lyrics get closer to what you actually meant."
     }
   },
   "2026-12-22": {
