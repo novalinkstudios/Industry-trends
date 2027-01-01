@@ -1,4 +1,75 @@
 {
+  "2027-01-01": {
+    "intro": "Happy New Year. Three things shaping the year ahead — and one personal challenge to start it off right.",
+    "trends": [
+      {
+        "title": "The demo era is over — AI agents now have to prove they work",
+        "source_url": "https://www.eweek.com/news/enterprise-ai-agent-predictions-2027/",
+        "body": "eWeek's 2027 enterprise predictions open with a blunt question: can your AI agents <em>resolve work without creating more of it</em>? After a year of impressive demos, the test shifts to operational proof — evidence that agents handle end-to-end tasks reliably under real conditions. One example from the piece: a security vendor found agents making requests that never appeared in their logged histories, raising questions about accountability when autonomous software acts outside its known playbook.",
+        "slants": {
+          "strategy": "Build your 2027 AI business cases around outcomes delivered, not capabilities demonstrated — the budget conversation has changed.",
+          "leaders": "Ask your teams for a simple metric for each AI agent: what does it resolve, and what new work does it create? That ratio is the real scorecard.",
+          "operations": "Start treating agent reliability like uptime — measure it, track it, and set thresholds before scaling.",
+          "pm": "Add an 'agent proof-of-value' milestone to AI-related projects — demo day is no longer the finish line.",
+          "admin": "You're often the first to see when a new tool creates more coordination work than it saves. That signal is exactly what leaders need in 2027."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one AI tool or feature your team adopted in 2026 — Copilot suggestions, an AI summarizer, an automated report.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I want to evaluate whether an AI tool is actually saving time or creating new work. Help me build a simple 3-question scorecard I can fill out in 2 minutes. The questions should measure: (1) time saved, (2) new tasks created by the tool, and (3) quality of output without human edits.\"</em>",
+            "Fill out the scorecard for your one tool. Be honest — it's a two-minute exercise.",
+            "Share your scorecard result in the group. Did the tool pass or fail your own test?"
+          ]
+        }
+      },
+      {
+        "title": "AI agents are joining the org chart — with permissions, budgets, and reviews",
+        "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/30/in-2027-ai-agents-join-the-enterprise-workforce/",
+        "body": "A Forbes Tech Council piece published this week argues that 2027 is when AI agents officially become managed workforce members — with identity, permissions, budgets, and accountability. The data backs the shift: <em>McKinsey's 2026 State of AI report found 40% of large enterprises are now scaling agents in at least one function</em>, up from 27% a year earlier. The question isn't whether agents can do the work. It's who's responsible when they do.",
+        "slants": {
+          "strategy": "Start mapping where agents sit in your workflows the way you'd map a new team member's responsibilities — ownership clarity prevents chaos later.",
+          "leaders": "The org chart conversation just expanded. Decide now which agent decisions require human sign-off and which can run autonomously — your team needs that clarity early.",
+          "operations": "Think of agent permissions the way you think about system access: least privilege, regular review, clear escalation paths.",
+          "pm": "When an agent is part of a project workflow, add it to the RACI chart. Knowing who owns the agent's output prevents finger-pointing later.",
+          "admin": "If you manage access, calendars, or coordination workflows, you're likely the person who'll onboard these agents into your team's systems. That expertise matters."
+        },
+        "challenge": {
+          "steps": [
+            "List every AI-powered tool or agent your team currently uses — include anything that takes action on its own, like auto-replies, scheduling assistants, or report generators.",
+            "For each one, answer three questions: Who set it up? Who monitors it? Who's accountable if it makes a mistake?",
+            "Open your company-approved AI tool and try this prompt: <em>\"Here's a list of AI tools my team uses, along with who set them up and who monitors them: [paste your list]. Identify any gaps — where is ownership unclear or where no one is monitoring the tool's output?\"</em>",
+            "Pick the one tool with the biggest ownership gap and flag it for your team.",
+            "Share your ownership map in the group — which AI tool on your team has the least clear accountability?"
+          ]
+        }
+      },
+      {
+        "title": "2027 hiring shifts from 'do you use AI?' to 'show me what you've built'",
+        "source_url": "https://www.forbes.com/sites/courtney-connley-hampton/2026/12/30/career-trends-for-2027-skilled-trades-up-workplace-monogamy-down/",
+        "body": "Forbes' 2027 career trends report highlights a shift in how employers evaluate AI skills. The question is no longer whether candidates use AI — it's what they've built with it. <em>LinkedIn data cited in the report shows AI-skill job postings rose roughly 65% over the past year.</em> The takeaway for teams: fluency is table stakes. The differentiator is applied judgment — knowing when AI output is right, when it's wrong, and what to do about it.",
+        "slants": {
+          "strategy": "When planning team capabilities for 2027, prioritize people who can evaluate AI output over people who can generate it — generation is the commodity now.",
+          "leaders": "Update your hiring criteria to include AI-applied skills, not just AI-awareness. Ask candidates what they've improved with AI — the answer reveals more than a certification.",
+          "operations": "The most valuable ops skill in 2027 is quality judgment at speed — catching what AI gets wrong before it reaches the next step in the process.",
+          "pm": "Build AI-review checkpoints into your project templates. The teams that succeed this year are the ones that treat review as a planned step, not an afterthought.",
+          "admin": "Your ability to spot what doesn't look right — a number that's off, a name that's wrong, a tone that's too formal — is the quality check AI can't do for itself. That makes you essential."
+        },
+        "challenge": {
+          "steps": [
+            "Think about one skill you use every day at work — something you're genuinely good at, whether it's spotting errors in reports, simplifying complex schedules, or reading the room in meetings.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I'm great at [your skill]. How could I use AI to make this skill even more valuable to my team in 2027? Give me three specific ideas, ranked from easiest to most impactful.\"</em>",
+            "Pick the easiest idea and try it this week.",
+            "Share your skill and the AI's top suggestion in the group — let's build a list of 'human skills + AI' combos for 2027."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "It's January 1. Let AI help you design a 30-day personal challenge you'll actually finish.",
+      "body": "New year, clean slate. Instead of a vague resolution, try a specific 30-day challenge — something small, daily, and personal. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
+      "prompt": "\"I want to start a 30-day personal challenge for January. Here's what I care about right now: [name 1–2 things — fitness, creativity, calm, learning, connection, whatever fits]. Give me 3 challenge ideas ranked by how likely I am to actually stick with them. For the top-ranked one, break it into a simple day-by-day plan for the first week.\"<br><br>That ranking technique — <em>give me options ranked by a specific criterion</em> — is one of the most practical prompting habits you can build. It works for decisions at work, at home, and everywhere in between."
+    }
+  },
   "2026-12-31": {
     "intro": "It's the last day of 2026. Three things to carry into the new year — and one personal prompt to close it out.",
     "trends": [
