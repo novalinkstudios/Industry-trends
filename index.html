@@ -978,7 +978,7 @@
           body: "As of yesterday, new AI workplace regulations are enforceable in California, Colorado, and several other states. CIO Dive's roundup highlights the biggest shifts: California now requires disclosure when automated tools are used in hiring and employment decisions, and <em>bars AI systems that attempt to infer employees' emotional states</em>. Colorado's replacement AI law demands notice when AI drives high-stakes decisions. These aren't proposals — they carry real penalties, and they apply whether your company built the AI or bought it.",
           slants: {
             strategy:   "Map which of your team's AI-powered workflows touch hiring, performance, or monitoring — that's where the new disclosure requirements bite first.",
-            leaders:    "A quick conversation with your HR and legal partners about which tools need disclosure puts you ahead of most teams entering 2027.",
+            technical:  "If you build or maintain systems that score, rank, or filter people — applicants, employees, customers — check whether your pipeline now triggers a disclosure requirement.",
             operations: "If your ops stack includes any automated scoring, routing, or monitoring that affects people decisions, confirm your documentation is current.",
             pm:         "Add a regulatory-check step to any AI rollout project — knowing which state laws apply before launch saves painful rework later.",
             admin:      "You're often the person who knows which tools are actually in use day to day — that inventory is exactly what compliance teams need right now."
@@ -999,7 +999,7 @@
           body: "Yahoo Finance's roundup of analyst forecasts for 2027 lands on a theme the whole C-suite will feel: <em>William Blair calls this a \"make-or-break year\" for AI return on investment</em>. Gartner predicts over 40% of agentic AI projects will be canceled by year's end. Forrester expects AI to claim one in every five dollars businesses spend on technology. The money isn't slowing — but the patience for pilots without payoff is.",
           slants: {
             strategy:   "This is the year to connect AI initiatives to measurable business outcomes — the teams that show real numbers will win the next round of funding.",
-            leaders:    "Ask each AI project owner one question this quarter: what's the evidence this is working? That simple habit sets the tone for a results-driven culture.",
+            technical:  "Instrument your AI features to track real usage metrics — latency, accuracy, adoption rate. Hard numbers from production are what keep your project funded.",
             operations: "You already track process metrics — cycle time, error rates, throughput. Apply those same measures to AI-assisted workflows and the ROI story tells itself.",
             pm:         "Building prove-it checkpoints into your project timelines gives sponsors confidence and keeps AI initiatives from drifting into permanent pilot mode.",
             admin:      "Keep a simple log of time saved (or not saved) by the AI tools you use daily — that firsthand data is more persuasive than any vendor's slide deck."
@@ -1019,7 +1019,7 @@
           body: "The World Economic Forum's Future of Jobs Report 2027 surveyed more than 1,500 employers across 55 economies. The headline: <em>53% now rank AI literacy as their top core skill</em> — ahead of every technical specialty. And 82% expect demand for it to keep rising through 2032. But the real signal is in what else made the top ten: resilience, creative thinking, and analytical judgment. The skill isn't coding. It's knowing how to direct AI, evaluate what it gives you, and decide what to do next.",
           slants: {
             strategy:   "When building your team's development plans for 2027, lead with AI judgment — the ability to evaluate output — not just tool proficiency.",
-            leaders:    "Championing an AI literacy investment this quarter is a high-leverage move — this report confirms it's the capability employers everywhere are prioritizing.",
+            technical:  "AI literacy for engineers means knowing when to trust model output in code reviews, data pipelines, and automated tests — and when to override it.",
             operations: "The most valuable ops skill in 2027 is spotting when AI output is wrong before it hits a customer or a report. That's AI literacy in action.",
             pm:         "Adding a verify-AI-output step to your team's workflows builds the exact skill employers now rank highest — and it makes every project more reliable.",
             admin:      "You already have sharp judgment about tone, context, and accuracy. That's the core of AI literacy — and this report confirms it's the skill employers want most."
@@ -15575,7 +15575,8 @@
   const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   const MONTHS_SHORT = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const WEEKDAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-  const ROLE_LABELS = { strategy: 'Strategy', operations: 'Operations', pm: 'Project Mgmt', admin: 'Administrative', leaders: 'Leaders' };
+  const ROLE_LABELS = { strategy: 'Strategy & Leaders', technical: 'Technical', operations: 'Operations', pm: 'Project Mgmt', admin: 'Administrative' };
+  const ROLE_ORDER = ['strategy', 'technical', 'operations', 'pm', 'admin'];
 
   function parseDate(key) {
     const [y, m, d] = key.split('-').map(Number);
@@ -15715,9 +15716,11 @@
 
   // ───────── Drop rendering ─────────
   function renderSlants(slants) {
-    return Object.entries(slants).map(([role, text]) =>
-      `<li><span class="role">${ROLE_LABELS[role] || role}</span>${text}</li>`
-    ).join('');
+    return ROLE_ORDER
+      .filter(role => slants[role])
+      .map(role =>
+        `<li><span class="role">${ROLE_LABELS[role]}</span>${slants[role]}</li>`
+      ).join('');
   }
 
   function renderChallenge(c) {

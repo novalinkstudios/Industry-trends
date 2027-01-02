@@ -43,8 +43,9 @@ Audience weighting (most → least): Strategy & Planning → Leaders → Operati
 ## Role slants
 
 - One sentence each. Don't pad.
-- Five slants per trend: strategy, leaders, operations, pm, admin.
-- The leaders slant targets people managers and senior managers — frame around what they can do with positional influence.
+- Five slants per trend: strategy, technical, operations, pm, admin.
+- The strategy slant targets leaders, executives, and strategy/planning roles — frame around positional influence: setting direction, funding enablement, modeling behavior.
+- The technical slant targets engineers, developers, programmers, and data/infrastructure roles — frame around building, maintaining, and improving systems.
 - Slants must be genuinely different for each role — if the same line could apply to all five, rework the trend framing.
 - POSITIVE AND EMPOWERING TONE. Every slant should leave the reader feeling more capable, not more anxious. Frame around opportunity, action, and what's possible — never around gaps, threats, or what's going wrong.
 - FRAME FROM THE HIRING AND TEAM-BUILDING SIDE. The audience is building, managing, and developing teams — not marketing themselves to another employer. Write about how to hire for the right skills, develop people, structure teams, and make smarter org decisions. Never encourage the reader to leave or position for the job market.
@@ -138,7 +139,7 @@ def validate(entry):
         if not t.get("body"):
             errors.append(f"Trend {i}: missing body")
         slants = t.get("slants", {})
-        for role in ("strategy", "leaders", "operations", "pm", "admin"):
+        for role in ("strategy", "technical", "operations", "pm", "admin"):
             if not slants.get(role):
                 errors.append(f"Trend {i}: missing slant '{role}'")
         ch = t.get("challenge", {})
